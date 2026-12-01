@@ -1,4 +1,12 @@
+# DEPRECATED, use:
+
+https://github.com/virtbase/proxmox-api
+
+cya
+
 # ProxmoxJS
+
+
 
 ProxmoxJS is a Proxmox API client for node.js:
 
